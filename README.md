@@ -3,7 +3,9 @@
 ## 🛍️ 2021–2022 Istanbul Shopping Mall Customer Analysis with Power BI
 This Power BI project analyzes shopping mall customer and sales behavior in Istanbul across the years 2021 and 2022. It provides deep insights into seasonal patterns, customer segments, and category-based sales trends.
 
-mall_sales
+
+<img width="747" height="511" alt="444765892-0b5adb32-8b6f-40fb-b011-04a20b72eeae" src="https://github.com/user-attachments/assets/59f0400b-3199-4dda-aedc-743e32aa7bb2" />
+
 
 ## 🔧 Data Cleaning & Price Normalization
 The original dataset contained inconsistent "price" values:
@@ -15,7 +17,9 @@ Else if [price] > 1000 → divide by 100
 Else if [price] > 100 → divide by 10
 As a result, all financial metrics were standardized, allowing for accurate KPIs and comparisons.
 
-## mall_customer1
+
+<img width="725" height="512" alt="444765942-ee482819-dd35-4c6c-bca7-59243feb6a4a" src="https://github.com/user-attachments/assets/c306fb46-dd9a-4b23-b24b-3e96fed77635" />
+
 
 ## 📊 Key Business Insights
 
